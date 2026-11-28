@@ -1,0 +1,10 @@
+{
+  "name": "Urban Air Quality Assistant",
+  "description": "AI-powered environmental health dashboard helping families and communities navigate severe winter smog and urban air pollution with live AQI data, daily routines, indoor air guides, and low-emission tracking.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
